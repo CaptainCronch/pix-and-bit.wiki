@@ -28,13 +28,13 @@ The main design pillars of Pix & Bit is Co-op oriented platforming and puzzles, 
 == Gameplay==
 ===Playable Characters===
 A playable character is a character that is controllable by a player.
-====[[GDD1/Pix|Pix]] (Player 1)====
+====[[Pix|Pix]] (Player 1)====
 
-====[[GDD1/Bit|Bit]] (Player 2)====
+====[[Bit|Bit]] (Player 2)====
 
-====[[GDD1/Chip|Chip]] (Player 1 or 3)====
+====[[Chip|Chip]] (Player 1 or 3)====
 
-====[[GDD1/Bug|Bug]] (Player 2 or 4)====
+====[[Bug|Bug]] (Player 2 or 4)====
 
 ===Non-Playable Characters===
 ====Friends====
@@ -42,9 +42,9 @@ A playable character is a character that is controllable by a player.
 *The Keyster, a fat six-legged hamster hiding inside keyholes ready to swallow keys of unsuspecting keyholders.
 
 ====Bosses====
-*Sorcerer King Girnigoe (based on kyunastralgoat's Girnigoe)
-*Triks & Hit (based on Jpepwepy's [[Triks (character)|Triks]] and [[Hit (character)|Hit]])
-*Cilantro Sky-Pirates (based on Jpepwepy's [[Captain Coriander Slantreaux (character)|Captain Coriander Slantreaux]] and [[Professor Parslei (character)|Professor Parslei]])
+*Sorcerer King Girnigoe (based on kyunastralgoat's and tequt's Girnigoe)
+*Triks & Hit (based on Jpepwepy's [[Triks|Triks]] and [[Hit|Hit]])
+*Cilantro Sky-Pirates (based on Jpepwepy's [[Captain Coriander Slantreaux|Captain Coriander Slantreaux]] and [[Parslei|Professor Parslei]])
 
 ==Graphical User Interface ==
 The '''Main Menu''' is the initial scene that loads after you run the program and all the intro-scenes finish running (Godot Engine logo ex.)
